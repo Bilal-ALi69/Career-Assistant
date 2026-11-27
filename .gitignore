@@ -27,3 +27,11 @@ frontend/graphify-out/
 *.sw?
 *.swo
 *~
+
+# Frontend env
+frontend/.env
+frontend/.env.local
+
+# Test / tooling caches
+.pytest_cache/
+.venv/
